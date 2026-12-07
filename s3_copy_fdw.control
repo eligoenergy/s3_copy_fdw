@@ -1,0 +1,6 @@
+comment = 'Read CSV objects from S3 as PostgreSQL foreign tables'
+default_version = '0.0.1'
+module_pathname = '$libdir/s3_copy_fdw'
+relocatable = true
+superuser = true
+trusted = false
